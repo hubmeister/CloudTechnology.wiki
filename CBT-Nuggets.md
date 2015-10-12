@@ -6,7 +6,6 @@ This is the progress and notes page for the classes in CBT Nuggets.
 * Various ramblings about the AWS infrastructure and advantages of AWS vs. data center.
 * General introduction to cloud computing and the advantages of moving a system to a cloud environment. 
 
-#Up Next
 ## AWS Foundations: Understanding Elastic Computing and AWS Global Infrastructure.
 AWS Global Infrastrcuture
 https://aws.amazon.com/about-aws/global-infrastructure/
@@ -20,5 +19,8 @@ There are at least two availability zones.
 
 You can ping each region to see the response time of each:
 http://www.cloudping.info/
+
+#Up Next
+## AWS Foundations: Is AWS Secure? How?
 
 
