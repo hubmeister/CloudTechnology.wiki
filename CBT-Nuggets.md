@@ -17,6 +17,7 @@ AWS Regions are geographically dispersed locations where Amazon has data centers
 Within the regions are availability zones. Each availability zones is a separate data center.
 There are at least two availability zones.
 
-Detailed list of availability zones:
+You can ping each region to see the response time of each:
+http://www.cloudping.info/
 
 
