@@ -27,4 +27,10 @@ Certifications and accreditation's are obtained as a non-disclosure  and include
 A complete list can be found at:
 http://aws.amazon.com/compliance/
 
+* Securioty Groups
+* VPC / ACL - a little more control than security groups - I/E (import/export) send hard drive to them
+* VPN Access / Security Gateway to and from your site.
+* Dedicated Server - Amazon will allow you dedicated hardware in their data center.
+ 
+
 
