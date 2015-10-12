@@ -1,6 +1,6 @@
 This is the progress and notes page for the classes in CBT Nuggets.
 
-**Finished:**
+**## Finished:**
 AWS Foundations What is Cloud? ... and what is Amazon doing there.
 *  Various ramblings about the AWS infrastructure and advantages of AWS vs. data center.
 
