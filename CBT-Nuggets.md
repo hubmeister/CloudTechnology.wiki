@@ -20,8 +20,3 @@ There are at least two availability zones.
 Detailed list of availability zones:
 
 
-AWS Global Infrastructure - Regions
-
-http://aws/amazon.com/about-aws/globalinfrastructure/
-
-
