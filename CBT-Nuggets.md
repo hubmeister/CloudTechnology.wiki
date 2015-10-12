@@ -22,5 +22,9 @@ http://www.cloudping.info/
 
 #Up Next
 ## AWS Foundations: Is AWS Secure? How?
+Physical, network, and server are some aspects of security that need to be looked at.
+Certifications and accreditation's are obtained as a non-disclosure  and include FIPS, ISO 27001, SOC3, etc.
+A complete list can be found at:
+http://aws.amazon.com/compliance/
 
 
