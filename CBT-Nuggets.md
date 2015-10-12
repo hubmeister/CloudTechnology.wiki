@@ -20,7 +20,6 @@ There are at least two availability zones.
 You can ping each region to see the response time of each:
 http://www.cloudping.info/
 
-#Up Next
 ## AWS Foundations: Is AWS Secure? How?
 Physical, network, and server are some aspects of security that need to be looked at.
 Certifications and accreditation's are obtained as a non-disclosure  and include FIPS, ISO 27001, SOC3, etc.
@@ -40,5 +39,7 @@ http://aws.amazon.com/compliance/
 * Authentication to your applications handled internally 
 
  
+#Up Next
+## AWS Foundations: Sign up for an AWS Account and Get Free Stuff
 
 
