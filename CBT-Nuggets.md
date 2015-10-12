@@ -33,6 +33,12 @@ http://aws.amazon.com/compliance/
 * Dedicated Server - Amazon will allow you dedicated hardware in their data center.
   (Note - I could not find any reference to this on Amazons web site)
 
+### IAM
+* Master account created at sign-up, all other added through IAM
+* Multifactor authentication support
+* API access through Access-ID / Secret Key
+* Authentication to your applications handled internally 
+
  
 
 
