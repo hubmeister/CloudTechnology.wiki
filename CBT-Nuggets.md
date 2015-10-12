@@ -6,4 +6,7 @@ AWS Foundations What is Cloud? ... and what is Amazon doing there - Various ramb
 **Up Next:**
 AWS Foundations: Understanding Elastic Computing and AWS Global Infrastructure.
 
+AWS Global Infrastructure - Regions
+http://aws/amazon.com/about-aws/globalinfrastructure/
+
 
