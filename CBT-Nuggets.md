@@ -7,6 +7,8 @@ This is the progress and notes page for the classes in CBT Nuggets.
 
 #Up Next
 ## AWS Foundations: Understanding Elastic Computing and AWS Global Infrastructure.
+Regions and Availability Zones
+http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html
 
 AWS Regions are geographically dispersed locations where Amazon has data centers.
 Within the regions are availability zones. Each availability zones is a separate data center.
