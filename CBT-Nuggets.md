@@ -31,6 +31,8 @@ http://aws.amazon.com/compliance/
 * VPC / ACL - a little more control than security groups - I/E (import/export) send hard drive to them
 * VPN Access / Security Gateway to and from your site.
 * Dedicated Server - Amazon will allow you dedicated hardware in their data center.
+  (Note - I could not find any reference to this on Amazons web site)
+
  
 
 
