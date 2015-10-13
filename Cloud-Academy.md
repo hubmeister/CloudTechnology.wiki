@@ -19,3 +19,5 @@ https://cloudacademy.com/amazon-web-services/aws-compute-fundamentals-course/aws
 
 
 AWS Lambda allows you to run custom functions without having to provision EC2 instances.
+
+Before you can add your Lambda function, you need to create two roles in IAM. 
