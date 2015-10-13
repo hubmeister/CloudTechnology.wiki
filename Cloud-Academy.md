@@ -13,6 +13,7 @@ For that reason, we recommend you take all three of our Solutions Architect Asso
 
 ## Left Off Here
 
- AWS120 AWS Lambda:
+### AWS120 AWS Lambda:
 
 https://cloudacademy.com/amazon-web-services/aws-compute-fundamentals-course/aws-lambda.html#collapse-1
+AWS Lambda allows you to run custom functions without having to provision EC2 instances.
