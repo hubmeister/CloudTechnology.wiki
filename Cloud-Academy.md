@@ -23,8 +23,8 @@ AWS Lambda allows you to run custom functions without having to provision EC2 in
 Before you can add your Lambda function, you need to create two roles in IAM. 
 
 * Invocation Role granting permission for 
-** events to invoke the function or 
-** for Lambda to pull from streams depending on the model used. Lambda models include push and pull. The former is invoked by the service triggering the event. The latter is invoked by Lambda to pull events from various streams. The second role is the 
+* events to invoke the function or 
+* for Lambda to pull from streams depending on the model used. Lambda models include push and pull. The former is invoked by the service triggering the event. The latter is invoked by Lambda to pull events from various streams. The second role is the 
 
 * Execution Role, which grants access to resources needed by the Lambda Function when it is running. Once both roles have been created, you can have the function.
 
