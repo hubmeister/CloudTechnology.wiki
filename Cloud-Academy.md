@@ -22,6 +22,17 @@ The blueprint does not specify the services that you need to master, that's why 
 Course is 11 lectures
 Practical training   
 
+Do the hands on labs at least twice.
+Take the practice test before the exam.
+
+In every AWS service page you will find two things, 
+1) getting started and 
+2) FAQ 
+Take some time on reading each section, there are many potential exam questions to be found in these sections. Some services have getting started videos that are good to watch. It will help you understand the general concepts of each service.
+
+AWS does not tell you the final score but the recommendation is to get at least 70%.
+Do the certification prep test at least twice.
+
 ## Finished
 
 
