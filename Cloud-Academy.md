@@ -31,7 +31,8 @@ In every AWS service page you will find two things,
 Take some time on reading each section, there are many potential exam questions to be found in these sections. Some services have getting started videos that are good to watch. It will help you understand the general concepts of each service.
 
 AWS does not tell you the final score but the recommendation is to get at least 70%.
-Do the certification prep test at least twice.
+
+Do the certification prep test at least twice. This will help you compare your progress with how you've done before. Cloud Academy is always updating the questions. 
 
 ## Finished
 
