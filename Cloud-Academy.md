@@ -34,6 +34,8 @@ AWS does not tell you the final score but the recommendation is to get at least 
 
 Do the certification prep test at least twice. This will help you compare your progress with how you've done before. Cloud Academy is always updating the questions. 
 
+Then make sure you take a practice exam. The questions are real close to what you will find on the exam.
+
 ## Finished
 
 
