@@ -4,8 +4,15 @@ https://cloudacademy.com/learning-paths/aws-sysops/
 
 ### Recommendations by CloudAcademy
 
+Course introduction, exam overview
+
 Before attempting the "AWS  Certified SysOps Administrator (Associate) " exam, you will need at least most of the skills required for the Solutions Architect Associate level certification. 
 For that reason, we recommend you take all three of our Solutions Architect Associate level courses, in addition to the SysOps certification course.
+
+80 minutes to complete
+Multiple choice and multiple answer questions
+55 questions (about 1 1/2 per question)
+$150
 
 
 ## Finished
