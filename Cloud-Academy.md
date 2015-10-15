@@ -23,7 +23,7 @@ Course is 11 lectures
 Practical training   
 
 Do the hands on labs at least twice.
-Take the practice test before the exam.
+Do the certification prep questions at least twice before the exam.
 
 In every AWS service page you will find two things, 
 1) getting started and 
