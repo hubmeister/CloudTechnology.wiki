@@ -14,6 +14,9 @@ Multiple choice and multiple answer questions
 55 questions (about 1 1/2 per question)
 $150
 
+Review the blueprint exam guide
+Defines abilities that the exam validates
+
 
 ## Finished
 
