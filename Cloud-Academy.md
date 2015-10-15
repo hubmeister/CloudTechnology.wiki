@@ -17,6 +17,10 @@ $150
 Review the blueprint exam guide
 Defines abilities that the exam validates
 
+The blueprint does not specify the services that you need to master, that's why Cloud Academy has practical study suggestions in a colored chart of the dashboard.
+
+Course is 11 lectures
+Practical training   
 
 ## Finished
 
