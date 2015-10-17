@@ -24,6 +24,10 @@ Learning Chef - 316 Pages - Rishabh Sharma - March 2015 - Packt Publishing ebook
 
 Chef Infrastructure Automation Cookbook - 278 pages - Second Edition - Matthias Marschall - May 2015 - Packt Publishing ebook + print $44.99
 
+Mastering Chef - 374 pages - Mayank Joshi - June 2015 - $44.99 Print + eBook
+
+
+
 
 
 
