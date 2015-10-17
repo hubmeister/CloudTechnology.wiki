@@ -22,5 +22,8 @@ The Ruby Programming Language - 446 pages - 2008 - David Flanagan - $39.99
 
 Learning Chef - 316 Pages - Rishabh Sharma - March 2015 - Packt Publishing ebook + print $49.99
 
+Chef Infrastructure Automation Cookbook - 278 pages - Second Edition - Matthias Marschall - May 2015 - Packt Publishing ebook + print $44.99
+
+
 
 
