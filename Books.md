@@ -26,7 +26,7 @@ Chef Infrastructure Automation Cookbook - 278 pages - Second Edition - Matthias 
 
 Mastering Chef - 374 pages - Mayank Joshi - June 2015 - $44.99 Print + eBook
 
-
+Packt Publishing
 
 
 
