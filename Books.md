@@ -1,12 +1,21 @@
 Cloud Related Books
 
-Ruby
+* Ruby
 
 Build Awesome Command-Line Applications in Ruby - 2012- - 214 pages - David Bryant Copeland
+
 Computer Science Programming Basics with Ruby - April 2014 - 188 pages - Ophir Frieder  $24.99
+
 Head First Ruby - April 2015 - 286 Pages - by Jay McGavren
+
 Programming Ruby 1.9 & 2.0 - The Pragmatic Programmers’ Guide - 2013 - 868 Pages - Dave Thomas
+
 Ruby Cookbook - March 2015 - 990 Pages-  Lucas Carlson - $49.99
+
 Ruby Under a Microscope An Illustrated Guide to Ruby Internals - 2013 - 362 pages - Pat Shaughnessy $39.99
+
 THE BOOK OF RUBY. Copyright © 2011 - 404 pages -  Huw Collingbourne - No Starch Press
+
 The Ruby Programming Language - 446 pages - 2008 - David Flanagan - $39.99
+
+* Chef
