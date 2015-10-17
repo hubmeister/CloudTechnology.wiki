@@ -1,6 +1,6 @@
 Cloud Related Books
 
-* Ruby
+# Ruby
 
 Build Awesome Command-Line Applications in Ruby - 2012- - 214 pages - David Bryant Copeland
 
@@ -18,4 +18,4 @@ THE BOOK OF RUBY. Copyright © 2011 - 404 pages -  Huw Collingbourne - No Starch
 
 The Ruby Programming Language - 446 pages - 2008 - David Flanagan - $39.99
 
-* Chef
+# Chef
