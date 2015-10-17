@@ -26,6 +26,9 @@ Chef Infrastructure Automation Cookbook - 278 pages - Second Edition - Matthias 
 
 Mastering Chef - 374 pages - Mayank Joshi - June 2015 - $44.99 Print + eBook - Packt Publishing
 
+# Docker
+
+Docker Cookbook - Oreilly Books - Solutions and Examples for Building Distributed Applications - Release Date: January 2015 - Pages: 346 - ebook Early Release $38.99 - print $44.99 November - Good Reviews
 
 
 
