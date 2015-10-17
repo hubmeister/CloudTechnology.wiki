@@ -19,3 +19,8 @@ THE BOOK OF RUBY. Copyright © 2011 - 404 pages -  Huw Collingbourne - No Starch
 The Ruby Programming Language - 446 pages - 2008 - David Flanagan - $39.99
 
 # Chef
+
+Learning Chef - 316 Pages - Rishabh Sharma - March 2015 - Packt Publishing ebook + print $49.99
+
+
+
