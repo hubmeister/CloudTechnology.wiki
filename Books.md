@@ -30,7 +30,6 @@ Mastering Chef - 374 pages - Mayank Joshi - June 2015 - $44.99 Print + eBook - P
 
 Docker Cookbook - Oreilly Books - Solutions and Examples for Building Distributed Applications - Release Date: January 2015 - Pages: 346 - ebook Early Release $38.99 - print $44.99 November - Good Reviews
 
-
-
+Using Docker - Oreilly Books -  Developing and Deploying Software with Container - Release Date: April 2015 - Pages: 346 - ebook Early Release $50.99 - print $59.99 December - Good Reviews
 
 
