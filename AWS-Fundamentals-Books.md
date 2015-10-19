@@ -18,23 +18,16 @@ Cloud Related Books
 
 # Chef
 
-Packtpub - Learning Chef - 316 Pages - Rishabh Sharma - March 2015 - ebook + print $49.99
-
-Packtpub - Chef Infrastructure Automation Cookbook - 278 pages - Second Edition - Matthias Marschall - May 2015 - ebook + print $44.99
-
-Packtpub - Mastering Chef - 374 pages - Mayank Joshi - June 2015 - $44.99 Print + eBook
+* Packtpub - Learning Chef - 316 Pages - Rishabh Sharma - March 2015 - ebook + print 9.99
+* Packtpub - Chef Infrastructure Automation Cookbook - 278 pages - Second Edition - Matthias Marschall - May 2015 - ebook + print 4.99
+* Packtpub - Mastering Chef - 374 pages - Mayank Joshi - June 2015 - 4.99 Print + eBook
 
 # Docker
 
-Oreilly- Docker Cookbook - Solutions and Examples for Building Distributed Applications - Release Date: January 2015 - Pages: 346 - ebook Early Release $38.99 - print $44.99 November 2015 - Good Reviews
-
-Oreilly -Using Docker -  Developing and Deploying Software with Container - Release Date: April 2015 - Pages: 346 - ebook Early Release $50.99 - print $59.99 December - Good Reviews
-
-Oreilly - Docker Up and Running - June 2015 - 222 pages - Karl Matthias & Sean P. Kane
-
-Packtpub - Docker Cookbook - June 2015 - 248 pages - Neependra Khare - PDF + print $44.99
-
-Packtpub - Build Your Own PaaS with Docker - April 2015 - 138 pages - PDF + print $29.99
-
-Packtpub - Learning Docker - June 2015 - 240 pages -  Pethuru Raj - PDF + print $49.99
+* Oreilly- Docker Cookbook - Solutions and Examples for Building Distributed Applications - Release Date: January 2015 - Pages: 346 - ebook Early Release 8.99 - print 4.99 November 2015 - Good Reviews
+* Oreilly -Using Docker -  Developing and Deploying Software with Container - Release Date: April 2015 - Pages: 346 - ebook Early Release 0.99 - print 9.99 December - Good Reviews
+* Oreilly - Docker Up and Running - June 2015 - 222 pages - Karl Matthias & Sean P. Kane
+* Packtpub - Docker Cookbook - June 2015 - 248 pages - Neependra Khare - PDF + print 4.99
+* Packtpub - Build Your Own PaaS with Docker - April 2015 - 138 pages - PDF + print 9.99
+* Packtpub - Learning Docker - June 2015 - 240 pages -  Pethuru Raj - PDF + print 9.99
 
