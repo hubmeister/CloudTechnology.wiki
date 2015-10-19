@@ -23,11 +23,11 @@ No Starch Press - THE BOOK OF RUBY. Copyright © 2011 - 404 pages -  Huw Colling
 
 # Chef
 
-Learning Chef - 316 Pages - Rishabh Sharma - March 2015 - Packt Publishing ebook + print $49.99
+Packtpub - Learning Chef - 316 Pages - Rishabh Sharma - March 2015 - ebook + print $49.99
 
-Chef Infrastructure Automation Cookbook - 278 pages - Second Edition - Matthias Marschall - May 2015 - Packt Publishing ebook + print $44.99
+Packtpub - Chef Infrastructure Automation Cookbook - 278 pages - Second Edition - Matthias Marschall - May 2015 - ebook + print $44.99
 
-Mastering Chef - 374 pages - Mayank Joshi - June 2015 - $44.99 Print + eBook - Packt Publishing
+Packtpub - Mastering Chef - 374 pages - Mayank Joshi - June 2015 - $44.99 Print + eBook
 
 # Docker
 
