@@ -8,7 +8,7 @@ Computer Science Programming Basics with Ruby - April 2014 - 188 pages - Ophir F
 
 Head First Ruby - April 2015 - 286 Pages - by Jay McGavren - ebook Early Release $38.99 - print $44.99 - November 2015 - Good Reviews
 
-Programming Ruby 1.9 & 2.0 - The Pragmatic Programmers’ Guide - 2013 - 868 Pages - Dave Thomas - ebook+paper $61.00 - Paper $50.00
+Programming Ruby 1.9 & 2.0 - The Pragmatic Programmers’ Guide - 2013 - 868 Pages - Dave Thomas - ebook+paper $61.00 - Paper $50.00 - ISBN ...5499
 
 Ruby Cookbook - March 2015 - 990 Pages-  Lucas Carlson - $49.99
 
