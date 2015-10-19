@@ -1,22 +1,25 @@
 Cloud Related Books
 
+# AWS 
+Packtpub - Learning AWS OpsWorks - PDF + print $32.99
+
 # Ruby
 
-Build Awesome Command-Line Applications in Ruby - 2012- - 214 pages - David Bryant Copeland
+Oreilly - Computer Science Programming Basics with Ruby - April 2014 - 188 pages - Ophir Frieder  $24.99
 
-Computer Science Programming Basics with Ruby - April 2014 - 188 pages - Ophir Frieder  $24.99
+Oreilly - Head First Ruby - April 2015 - 286 Pages - by Jay McGavren - ebook Early Release $38.99 - print $44.99 - November 2015 - Good Reviews
 
-Head First Ruby - April 2015 - 286 Pages - by Jay McGavren - ebook Early Release $38.99 - print $44.99 - November 2015 - Good Reviews
+Oreilly - Ruby Cookbook - March 2015 - 990 Pages-  Lucas Carlson - $49.99
 
-Programming Ruby 1.9 & 2.0 - The Pragmatic Programmers’ Guide - 2013 - 868 Pages - Dave Thomas - ebook+paper $61.00 - Paper $50.00 - ISBN ...5499
+Oreilly - The Ruby Programming Language - 446 pages - 2008 - David Flanagan - $39.99
 
-Ruby Cookbook - March 2015 - 990 Pages-  Lucas Carlson - $49.99
+Pragmatic Bookshelf - Programming Ruby 1.9 & 2.0 - The Pragmatic Programmers’ Guide - 2013 - 868 Pages - Dave Thomas - ebook+paper $61.00 - Paper $50.00 - ISBN ...5499
 
-Ruby Under a Microscope An Illustrated Guide to Ruby Internals - 2013 - 362 pages - Pat Shaughnessy $39.99
+Pragmatic Bookshelf - Build Awesome Command-Line Applications in Ruby - 2012- - 214 pages - David Bryant Copeland
 
-THE BOOK OF RUBY. Copyright © 2011 - 404 pages -  Huw Collingbourne - No Starch Press
+No Starch Press - Ruby Under a Microscope An Illustrated Guide to Ruby Internals - 2013 - 362 pages - Pat Shaughnessy $39.99
 
-The Ruby Programming Language - 446 pages - 2008 - David Flanagan - $39.99
+No Starch Press - THE BOOK OF RUBY. Copyright © 2011 - 404 pages -  Huw Collingbourne 
 
 # Chef
 
@@ -28,7 +31,15 @@ Mastering Chef - 374 pages - Mayank Joshi - June 2015 - $44.99 Print + eBook - P
 
 # Docker
 
-Docker Cookbook - Oreilly Books - Solutions and Examples for Building Distributed Applications - Release Date: January 2015 - Pages: 346 - ebook Early Release $38.99 - print $44.99 November - Good Reviews
+Oreilly- Docker Cookbook - Solutions and Examples for Building Distributed Applications - Release Date: January 2015 - Pages: 346 - ebook Early Release $38.99 - print $44.99 November 2015 - Good Reviews
 
-Using Docker - Oreilly Books -  Developing and Deploying Software with Container - Release Date: April 2015 - Pages: 346 - ebook Early Release $50.99 - print $59.99 December - Good Reviews
+Oreilly -Using Docker -  Developing and Deploying Software with Container - Release Date: April 2015 - Pages: 346 - ebook Early Release $50.99 - print $59.99 December - Good Reviews
+
+Oreilly - Docker Up and Running - June 2015 - 222 pages - Karl Matthias & Sean P. Kane
+
+Packtpub - Docker Cookbook - June 2015 - 248 pages - Neependra Khare - PDF + print $44.99
+
+Packtpub - Build Your Own PaaS with Docker - April 2015 - 138 pages - PDF + print $29.99
+
+Packtpub - Learning Docker - June 2015 - 240 pages -  Pethuru Raj - PDF + print $49.99
 
