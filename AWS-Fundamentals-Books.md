@@ -1,7 +1,9 @@
 Cloud Related Books
 
-# AWS 
-Packtpub - Learning AWS OpsWorks - PDF + print $32.99
+# AWS
+Packtpub - Learning AWS OpsWorks - Todd Rosner - September 2013 - PDF + print $32.99
+Packtpub - Mastering AWS Development - Uchit Vyas - June 2015 - PDF + print $49.99
+Packtpub - Amazon S3 Cookbook - Naoya Hashimoto - August 2015 -  PDF + print $49.99 
 
 # Ruby
 
