@@ -6,7 +6,7 @@ Build Awesome Command-Line Applications in Ruby - 2012- - 214 pages - David Brya
 
 Computer Science Programming Basics with Ruby - April 2014 - 188 pages - Ophir Frieder  $24.99
 
-Head First Ruby - April 2015 - 286 Pages - by Jay McGavren
+Head First Ruby - April 2015 - 286 Pages - by Jay McGavren - ebook Early Release $38.99 - print $44.99 - November 2015 - Good Reviews
 
 Programming Ruby 1.9 & 2.0 - The Pragmatic Programmers’ Guide - 2013 - 868 Pages - Dave Thomas
 
@@ -31,5 +31,4 @@ Mastering Chef - 374 pages - Mayank Joshi - June 2015 - $44.99 Print + eBook - P
 Docker Cookbook - Oreilly Books - Solutions and Examples for Building Distributed Applications - Release Date: January 2015 - Pages: 346 - ebook Early Release $38.99 - print $44.99 November - Good Reviews
 
 Using Docker - Oreilly Books -  Developing and Deploying Software with Container - Release Date: April 2015 - Pages: 346 - ebook Early Release $50.99 - print $59.99 December - Good Reviews
-
 
