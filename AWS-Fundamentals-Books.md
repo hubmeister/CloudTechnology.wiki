@@ -18,7 +18,7 @@ Cloud Related Books
 
 # Chef
 
-* Packtpub - Learning Chef - 316 Pages - Rishabh Sharma - March 2015 - ebook + print $49.99
+* Packtpub - Learning Chef - 316 Pages - Rishabh Sharma - March 2015 - ebook + print $49.99 (Purchased 10/19/2015)
 * Packtpub - Chef Infrastructure Automation Cookbook - 278 pages - Second Edition - Matthias Marschall - May 2015 - ebook + print $44.99
 * Packtpub - Mastering Chef - 374 pages - Mayank Joshi - June 2015 - $44.99 Print + eBook
 * Packtpub - Chef Essentials - John Ewart - September 2014 - 218 pages - $44.99 Print + eBook
