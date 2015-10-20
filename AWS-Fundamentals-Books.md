@@ -25,7 +25,7 @@ Cloud Related Books
 # Docker
 
 * Oreilly- Docker Cookbook - Solutions and Examples for Building Distributed Applications - Release Date: January 2015 - Pages: 346 - ebook Early Release $38.99 - print $44.99 November 2015 - Good Reviews
-* Oreilly -Using Docker -  Developing and Deploying Software with Container - Release Date: April 2015 - Pages: 346 - ebook Early Release 0.99 - print 9.99 December - Good Reviews
+* Oreilly -Using Docker -  Developing and Deploying Software with Container - Release Date: April 2015 - Pages: 346 - ebook Early Release 50.99 - print 59.99 December - Good Reviews
 * Oreilly - Docker Up and Running - June 2015 - 222 pages - Karl Matthias & Sean P. Kane - Print + Ebook: $38.49
 * Packtpub - Docker Cookbook - June 2015 - 248 pages - Neependra Khare - PDF + print $44.99
 * Packtpub - Build Your Own PaaS with Docker - April 2015 - 138 pages - PDF + print $29.99
