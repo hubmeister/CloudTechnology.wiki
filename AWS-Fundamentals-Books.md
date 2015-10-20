@@ -30,5 +30,5 @@ Cloud Related Books
 * Packtpub - Docker Cookbook - June 2015 - 248 pages - Neependra Khare - PDF + print 4.99
 * Packtpub - Build Your Own PaaS with Docker - April 2015 - 138 pages - PDF + print 9.99
 * Packtpub - Learning Docker - June 2015 - 240 pages -  Pethuru Raj - PDF + print 9.99
-* The Docker Book - September 2015 - James Turnbull - $9.99
+* The Docker Book - September 2015 - James Turnbull - $9.99 (Purchased 10/19/2015)
 
