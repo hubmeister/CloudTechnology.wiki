@@ -18,10 +18,10 @@ Cloud Related Books
 
 # Chef
 
-* Packtpub - Learning Chef - 316 Pages - Rishabh Sharma - March 2015 - ebook + print 49.99
-* Packtpub - Chef Infrastructure Automation Cookbook - 278 pages - Second Edition - Matthias Marschall - May 2015 - ebook + print 44.99
-* Packtpub - Mastering Chef - 374 pages - Mayank Joshi - June 2015 - 44.99 Print + eBook
-
+* Packtpub - Learning Chef - 316 Pages - Rishabh Sharma - March 2015 - ebook + print $49.99
+* Packtpub - Chef Infrastructure Automation Cookbook - 278 pages - Second Edition - Matthias Marschall - May 2015 - ebook + print $44.99
+* Packtpub - Mastering Chef - 374 pages - Mayank Joshi - June 2015 - $44.99 Print + eBook
+* Packtpub - Chef Essentials - John Ewart - September 2014 - 218 pages - $44.99 Print + eBook
 # Docker
 
 * Oreilly- Docker Cookbook - Solutions and Examples for Building Distributed Applications - Release Date: January 2015 - Pages: 346 - ebook Early Release $38.99 - print $44.99 November 2015 - Good Reviews
