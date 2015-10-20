@@ -33,7 +33,7 @@ Cloud Related Books
 * The Docker Book - September 2015 - James Turnbull - $9.99 (Purchased 10/19/2015)
 
 # Github
-* Oreilly - Introducing GitHub - A Non-Technical Guide - 142 Pages - Peter Ball - PDF + print $27.49
+* Oreilly - Introducing GitHub - A Non-Technical Guide - 142 Pages - Peter Ball - PDF + print $27.49 (Purchased 10/19/2015)
 * Oreilly - Git for Teams, A User-Centered Approach to Creating Efficient Workflows in Git - 356 Pages - Emma Jane - PDF + print $54.99
 * Oreilly - Building Tools with GitHub, Customize Your Workflow - August 2015 - 250 Pages - Chris Dawson - Early Ebook 33.99 Pre Order Print $39.99
 Print ISBN:978-1-4919-3350-3 | ISBN 10:1-4919-3350-XEarly Release Ebook ISBN:978-1-4919-3343-5 | ISBN 10:1-4919-3343-7
