@@ -23,6 +23,7 @@ Cloud Related Books
 * Packtpub - Mastering Chef - 374 pages - Mayank Joshi - June 2015 - $44.99 Print + eBook
 * Packtpub - Chef Essentials - John Ewart - September 2014 - 218 pages - $44.99 Print + eBook
 * Oreilly - Learning Chef A Guide to Configuration Management and Automation - Mischa Taylor, Seth Vargo - November 2014 - Pages: 366 - $43.99 Print + eBook
+* Customizing Chef Getting the Most Out of Your Infrastructure Automation - Jon Cowie - August 2014 - Pages: 388 - $43.99 Print + eBook (Purchased 10/19/2015)
 
 # Docker
 
