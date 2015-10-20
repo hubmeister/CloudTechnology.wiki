@@ -1,19 +1,19 @@
 Cloud Related Books
 
 # AWS
-* Packtpub - Learning AWS OpsWorks - Todd Rosner - September 2013 - PDF + print 32.99
-* Packtpub - Mastering AWS Development - Uchit Vyas - June 2015 - PDF + print 49.99
-* Packtpub - Amazon S3 Cookbook - Naoya Hashimoto - August 2015 -  PDF + print 49.99 
+* Packtpub - Learning AWS OpsWorks - Todd Rosner - September 2013 - PDF + print $32.99
+* Packtpub - Mastering AWS Development - Uchit Vyas - June 2015 - PDF + print $49.99
+* Packtpub - Amazon S3 Cookbook - Naoya Hashimoto - August 2015 -  PDF + print $49.99 
 
 # Ruby
 
-* Oreilly - Computer Science Programming Basics with Ruby - April 2014 - 188 pages - Ophir Frieder  24.99
-* Oreilly - Head First Ruby - April 2015 - 286 Pages - by Jay McGavren - ebook Early Release 38.99 - print 44.99 - November 2015 - Good Reviews
-* Oreilly - Ruby Cookbook - March 2015 - 990 Pages-  Lucas Carlson - 49.99
-* Oreilly - The Ruby Programming Language - 446 pages - 2008 - David Flanagan - 39.99
-* Pragmatic Bookshelf - Programming Ruby 1.9 & 2.0 - The Pragmatic Programmers’ Guide - 2013 - 868 Pages - Dave Thomas - ebook+paper 61.00 - Paper 50.00 - ISBN ...5499
+* Oreilly - Computer Science Programming Basics with Ruby - April 2014 - 188 pages - Ophir Frieder  $24.99
+* Oreilly - Head First Ruby - April 2015 - 286 Pages - by Jay McGavren - ebook Early Release $38.99 - print $44.99 - November 2015 - Good Reviews
+* Oreilly - Ruby Cookbook - March 2015 - 990 Pages-  Lucas Carlson - $49.99
+* Oreilly - The Ruby Programming Language - 446 pages - 2008 - David Flanagan - $39.99
+* Pragmatic Bookshelf - Programming Ruby 1.9 & 2.0 - The Pragmatic Programmers’ Guide - 2013 - 868 Pages - Dave Thomas - ebook+paper $61.00 - Paper $50.00 - ISBN ...5499
 * Pragmatic Bookshelf - Build Awesome Command-Line Applications in Ruby - 2012- - 214 pages - David Bryant Copeland
-* No Starch Press - Ruby Under a Microscope An Illustrated Guide to Ruby Internals - 2013 - 362 pages - Pat Shaughnessy 39.99
+* No Starch Press - Ruby Under a Microscope An Illustrated Guide to Ruby Internals - 2013 - 362 pages - Pat Shaughnessy $39.99
 * No Starch Press - THE BOOK OF RUBY. Copyright © 2011 - 404 pages -  Huw Collingbourne 
 
 # Chef
