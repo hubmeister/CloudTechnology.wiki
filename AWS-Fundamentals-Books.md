@@ -32,7 +32,7 @@ Cloud Related Books
 * Oreilly - Docker Up and Running - June 2015 - 222 pages - Karl Matthias & Sean P. Kane - Print + Ebook: $38.49
 * Packtpub - Docker Cookbook - June 2015 - 248 pages - Neependra Khare - PDF + print $44.99
 * Packtpub - Build Your Own PaaS with Docker - April 2015 - 138 pages - PDF + print $29.99
-* Packtpub - Learning Docker - June 2015 - 240 pages -  Pethuru Raj - PDF + print $49.99
+* Packtpub - Learning Docker - June 2015 - 240 pages -  Pethuru Raj - PDF + print $49.99 (Purchased 10/19/2015)
 * The Docker Book - September 2015 - James Turnbull - $9.99 (Purchased 10/19/2015)
 
 # Github
