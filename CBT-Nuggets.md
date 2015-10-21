@@ -48,6 +48,15 @@ http://aws.amazon.com/compliance/
 
 * EC2 Instances are made up of AMI (Amazon Machine Images)
 * Redhat Enterprise 6.4 is part of the free tier available
+* Virtual server is a instance - whether it is running or not
+* AMI is a machine disk template
+* Can't connect a DVD to the cloud unless there is a third party way to do it.
+* You can get a single server install of ESXi for free (side note)
+* You can import an Virtual machine image from ESXi into AWS and later export it
+* You can only export AMI's that have been previously imported.
+
+
+
 # Up Next
 ## EC2 Services: EC2 Pricing 
 
