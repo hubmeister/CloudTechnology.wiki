@@ -61,6 +61,11 @@ http://aws.amazon.com/compliance/
 * S3 is highly reliable storage
 * Elastic Compute Unit (ECU) is a basic unit of computing power.
 * 1 ECU = 1.0 to 1.2 Ghz 2007 Intel Xeon Processor - combined with the number of cores
+* EC2 instance types:
+http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-types.html
+https://aws.amazon.com/ec2/instance-types/
+http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/t2-instances.html
+http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Instances.html
 
 
 # Up Next
