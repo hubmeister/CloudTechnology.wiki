@@ -59,6 +59,8 @@ http://aws.amazon.com/compliance/
   permanent storage.
 * You can create snapshots of ephemeral storage to preserve any changes to the system.
 * S3 is highly reliable storage
+* Elastic Compute Unit (ECU) is a basic unit of computing power.
+* 
 
 
 # Up Next
