@@ -55,8 +55,10 @@ http://aws.amazon.com/compliance/
 * You can import an Virtual machine image from ESXi into AWS and later export it
 * You can only export AMI's that have been previously imported.
 * When running Windows in AWS, part of the cost of running the instance includes Microsoft licensing.
-* Ephemeral storage is temporary storage used by instances and Elastic Block Store is 
-  permanent storage 
+* Ephemeral storage is temporary storage used by instances and Elastic Block Store (EBS) is 
+  permanent storage.
+* You can create snapshots of ephemeral storage to preserve any changes to the system.
+* S3 is highly reliable storage
 
 
 # Up Next
