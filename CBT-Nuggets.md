@@ -39,7 +39,6 @@ http://aws.amazon.com/compliance/
 * Authentication to your applications handled internally 
 
  
-#Up Next
 ## AWS Foundations: Sign up for an AWS Account and Get Free Stuff
-
-
+* Amazons limits are noted at:
+#Up Next
