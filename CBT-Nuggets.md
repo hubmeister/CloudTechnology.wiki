@@ -41,4 +41,23 @@ http://aws.amazon.com/compliance/
  
 ## AWS Foundations: Sign up for an AWS Account and Get Free Stuff
 * Amazons limits are noted at: https://aws.amazon.com/free
+* Reserved pricing is cheaper but if it expires, it convert over to normal pricing.
+* 
 # Up Next
+## EC2 Services: Elastic compute Cloud
+
+## EC2 Services: EC2 Pricing 
+
+## EC2 Services: Practical EC2 
+
+## AWS Storage: Cloud Storage Options 
+
+## AWS Storage: Practical AWS Storage 
+
+## AWS Services: VPC, ELB, Route53, CloudWatch, and Auto Scaling 
+
+## AWS Services: SES, SNS, SQS 
+
+## AWS Services: Database Options and the AWS API 
+
+## AWS Services: CloudFront, CloudFormation, and Elastic Beanstalk 
