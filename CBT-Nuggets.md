@@ -66,7 +66,7 @@ http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-types.html
 https://aws.amazon.com/ec2/instance-types/
 http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/t2-instances.html
 http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Instances.html
-
+* Amazon Horizontal Computing - A term Amazon has created.
 
 # Up Next
 ## EC2 Services: EC2 Pricing 
