@@ -43,9 +43,12 @@ http://aws.amazon.com/compliance/
 * Amazons limits are noted at: https://aws.amazon.com/free
 * Reserved pricing is cheaper but if it expires, it convert over to normal pricing.
 * 
-# Up Next
+
 ## EC2 Services: Elastic compute Cloud
 
+* EC2 Instances are made up of AMI (Amazon Machine Images)
+
+# Up Next
 ## EC2 Services: EC2 Pricing 
 
 ## EC2 Services: Practical EC2 
