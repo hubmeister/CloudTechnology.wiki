@@ -40,5 +40,5 @@ http://aws.amazon.com/compliance/
 
  
 ## AWS Foundations: Sign up for an AWS Account and Get Free Stuff
-* Amazons limits are noted at:
-#Up Next
+* Amazons limits are noted at: https://aws.amazon.com/free
+# Up Next
