@@ -60,7 +60,7 @@ http://aws.amazon.com/compliance/
 * You can create snapshots of ephemeral storage to preserve any changes to the system.
 * S3 is highly reliable storage
 * Elastic Compute Unit (ECU) is a basic unit of computing power.
-* 
+* 1 ECU = 1.0 to 1.2 Ghz 2007 Intel Xeon Processor - combined with the number of cores
 
 
 # Up Next
