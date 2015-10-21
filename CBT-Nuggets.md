@@ -47,7 +47,7 @@ http://aws.amazon.com/compliance/
 ## EC2 Services: Elastic compute Cloud
 
 * EC2 Instances are made up of AMI (Amazon Machine Images)
-
+* Redhat Enterprise 6.4 is part of the free tier available
 # Up Next
 ## EC2 Services: EC2 Pricing 
 
