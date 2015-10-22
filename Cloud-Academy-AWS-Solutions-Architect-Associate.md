@@ -1,1 +1,0 @@
-Cloud Academy AWS Solutions Architect Associate Training
