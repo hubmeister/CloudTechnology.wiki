@@ -1,9 +1,12 @@
 # Cloud Academy AWS Solutions Architect Associate Training
 ## AWS Solutions Architect Associate Level Certification Course - Part 1 of 3
 
+# Introduction to the Certification
 * The videos themselves along with the related practice quizzes CloudAcademy has made available aren't enough. You'll also need your own practical experience building and destroying real world AWS deployments.
 * Overview of the entire Amazon Web Services, AWS
 * In 2006 Amazon decided to reallocate some of the excess compute and storage resources left temporarily unused by their retail operation, and make them available for anyone wanting to remotely run their own web applications
+
+# Overview about AWS
 * Review of services
 * Dynamo DB is a nosql database
 * Elastic Cache is a intelligent cache 
@@ -20,3 +23,5 @@
 * For some purposes like configuring EC2 instances, availability zones within your current region can be specified. You might in fact want to spread your instances across multiple AZ to protect against failures.
 * if one availability zone goes down your servers perhaps running behind the shared load balancer and another zone can pick up at least some of the load. 
 * Amazon only bills for the actual resources use.
+* You can keep close track to your cost through CloudWatch
+*
