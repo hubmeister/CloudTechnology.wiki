@@ -7,3 +7,5 @@
 * Review of services
 * Dynamo DB is a nosql database
 * Elastic Cache is a intelligent cache 
+* VPC Virtual Private Cloud a critically important service from an exam perspective which allows you to create private networks completely shut off from the internet or other VPCs in which to carry out sensitive communications are developed in.
+* The application services cluster includes SQS Simple Queue Service for controlling messages sent between application components. SWF Simple Work Flow for programmatic control of application activity and SES Simple Email Service Amazon's industrial strength outgoing email application. 
