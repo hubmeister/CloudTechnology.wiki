@@ -11,3 +11,7 @@
 * The application services cluster includes SQS Simple Queue Service for controlling messages sent between application components. SWF Simple Work Flow for programmatic control of application activity and SES Simple Email Service Amazon's industrial strength outgoing email application. 
 * Deployment and management includes elastic beanstalk which provides instances with pre-built software stack environments to simplify application deployments and the templates of CloudFormation which create prefabricated instances for common task like LAMP or WordPress server. 
 * SNS Simple Notification Service under mobile services makes pushing messages to mobile subscribe as straight forward integrated task.
+* WorkSpaces and Zocalo from Enterprise Applications are unlikely to show up on this exam. 
+* Besides this you must also be familiar with Import/Export allowing the physical movement of data between AWS and your local site, Multi-AZ Deployment for airproof failovers, the Elastic IP to associate instances and other resources with static IP addresses and in general the elements of good Disaster Recovery Preparation. 
+
+* Snapshots can be copied within regions
