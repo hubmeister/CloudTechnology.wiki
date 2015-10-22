@@ -14,4 +14,9 @@
 * WorkSpaces and Zocalo from Enterprise Applications are unlikely to show up on this exam. 
 * Besides this you must also be familiar with Import/Export allowing the physical movement of data between AWS and your local site, Multi-AZ Deployment for airproof failovers, the Elastic IP to associate instances and other resources with static IP addresses and in general the elements of good Disaster Recovery Preparation. 
 
-* Snapshots can be copied within regions
+* AMIs and EBS snapshots are regional and all snapshots can be copied between regions and volumes and instances are tied to specific availability zones. 
+
+* S3 buckets are global
+* For some purposes like configuring EC2 instances, availability zones within your current region can be specified. You might in fact want to spread your instances across multiple AZ to protect against failures.
+* if one availability zone goes down your servers perhaps running behind the shared load balancer and another zone can pick up at least some of the load. 
+* Amazon only bills for the actual resources use.
