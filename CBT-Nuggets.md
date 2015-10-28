@@ -76,6 +76,9 @@ On demand - most expensive
 Reserved -
 Spot - 
 
+price comparison
+http://www.ec2instances.info/
+
 ## EC2 Services: Practical EC2 
 
 ## AWS Storage: Cloud Storage Options 
