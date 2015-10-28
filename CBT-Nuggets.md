@@ -71,6 +71,11 @@ http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Instances.html
 # Up Next
 ## EC2 Services: EC2 Pricing 
 
+* Pricing model
+On demand - most expensive
+Reserved -
+Spot - 
+
 ## EC2 Services: Practical EC2 
 
 ## AWS Storage: Cloud Storage Options 
