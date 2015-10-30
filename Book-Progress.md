@@ -39,7 +39,7 @@ devtmpfs        490M   56K  490M   1% /dev
 tmpfs           499M     0  499M   0% /dev/shm
 
 [ec2-user@ip-172-31-23-121 ~]$ cat /etc/fstab
-#
+
 LABEL=/     /           ext4    defaults,noatime  1   1
 tmpfs       /dev/shm    tmpfs   defaults        0   0
 devpts      /dev/pts    devpts  gid=5,mode=620  0   0
