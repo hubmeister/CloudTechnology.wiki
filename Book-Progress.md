@@ -9,10 +9,9 @@ Left off on page 38 examining the built-in Chef recipes for your layer.
 Need to resize the volumes on my existing EBS because I will exceed 30G using the exercises in this book:
 
 http://atodorov.org/blog/2014/02/07/aws-tip-shrinking-ebs-root-volume-size/
-``
 
 Write down details of volume you want to expand:
-
+``
     Name: AWS-Linux
     Instance ID: i-6cba8ba9
     Root device /dev/xvda
