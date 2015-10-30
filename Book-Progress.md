@@ -36,14 +36,9 @@ AZ: us-west-2a
     timeout=1
     hiddenmenu
 
-    [See below](#Deep-Dive Details Section) for details.
-    ...
-    Deep-Dive Details Section
-    =========================
-    ...
-
 
 /etc/grub file:
+
     default=0
     fallback=1
     timeout=1
