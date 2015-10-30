@@ -28,6 +28,23 @@ Root device /dev/xvda
 Block devices /dev/xvda
 AZ: us-west-2a
 
+
+/etc/grub file:
+
+    ```no-highlight
+    default=0
+    fallback=1
+    timeout=1
+    hiddenmenu
+
+    [See below](#Deep-Dive Details Section) for details.
+    ...
+    Deep-Dive Details Section
+    =========================
+    ...
+    ```
+
+
 /etc/grub file:
     default=0
     fallback=1
