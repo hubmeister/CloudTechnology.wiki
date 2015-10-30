@@ -33,6 +33,7 @@ Write down details of volume you want to shrink:
 
 
 [ec2-user@ip-172-31-23-121 ~]$ df -h
+
     Filesystem      Size  Used Avail Use% Mounted on
     /dev/xvda1      7.8G  1.2G  6.6G  15% /
     devtmpfs        490M   56K  490M   1% /dev
@@ -47,6 +48,7 @@ Write down details of volume you want to shrink:
     proc        /proc       proc    defaults        0   0
 
 [ec2-user@ip-172-31-23-121 ~]$ cat /etc/mtab
+
     rootfs / rootfs rw 0 0
     proc /proc proc rw,relatime 0 0
     sysfs /sys sysfs rw,relatime 0 0
