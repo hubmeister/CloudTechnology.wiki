@@ -1,4 +1,4 @@
-Learning Chef (for some reason this book showed up in my account in Packtbub on 10/17/2015) - page 14
+Learning Chef (for some reason this book showed up in my account in Packtpub on 10/17/2015) - page 14
 
 Working on Learning AWS OpsWorks. I have the stack created and added the PHP app to the layer with an ELB included. Now added a MySQL Layer. It talks about auto healing on p 46. For more detail on auto healing see:
 http://docs.aws.amazon.com/opsworks/latest/userguide/workinginstances-autohealing.html
