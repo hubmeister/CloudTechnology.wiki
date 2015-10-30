@@ -21,10 +21,10 @@ AZ: us-west-2a
 
 /etc/grub file:
 ``
-default=0
-fallback=1
-timeout=1
-hiddenmenu
+    default=0
+    fallback=1
+    timeout=1
+    hiddenmenu
 
 /etc/grub file:
 
