@@ -31,7 +31,6 @@ AZ: us-west-2a
 
 /etc/grub file:
 
-    ```no-highlight
     default=0
     fallback=1
     timeout=1
@@ -42,7 +41,6 @@ AZ: us-west-2a
     Deep-Dive Details Section
     =========================
     ...
-    ```
 
 
 /etc/grub file:
