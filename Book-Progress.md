@@ -17,7 +17,13 @@ Instance ID: i-6cba8ba9
 Root device /dev/xvda
 Block devices /dev/xvda
 AZ: us-west-2a
-
+    ```no-highlight
+    [See below](#Deep-Dive Details Section) for details.
+    ...
+    Deep-Dive Details Section
+    =========================
+    ...
+    ```
 /etc/grub file:
     default=0
     fallback=1
