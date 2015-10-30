@@ -12,7 +12,7 @@ http://atodorov.org/blog/2014/02/07/aws-tip-shrinking-ebs-root-volume-size/
 
 Write down details of volume you want to expand:
 
-``
+
 Name: AWS-Linux
 Instance ID: i-6cba8ba9
 Root device /dev/xvda
@@ -20,7 +20,7 @@ Block devices /dev/xvda
 AZ: us-west-2a
 
 /etc/grub file:
-
+``
 default=0
 fallback=1
 timeout=1
