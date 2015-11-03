@@ -30,7 +30,7 @@ Write down details of volume you want to shrink:
     title CentOS Linux (3.10.0-229.11.1.el7.x86_64) 7 (Core)
 	root (hd0)
 	kernel /boot/vmlinuz-3.10.0-229.11.1.el7.x86_64 ro root=UUID=0f790447-ebef-4ca0-b229-d0aa1985d57f console=hvc0 LANG=en_US.UTF-8
-title CentOS Linux 7 (3.10.0-123.8.1.el7.x86_64)
+    title CentOS Linux 7 (3.10.0-123.8.1.el7.x86_64)
 	root (hd0)
 	kernel /boot/vmlinuz-3.10.0-123.8.1.el7.x86_64 ro root=UUID=0f790447-ebef-4ca0-b229-d0aa1985d57f console=hvc0 LANG=en_US.UTF-8
 	initrd /boot/initramfs-3.10.0-123.8.1.el7.x86_64.img
