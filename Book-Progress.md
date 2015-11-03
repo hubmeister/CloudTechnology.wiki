@@ -33,6 +33,7 @@ Write down details of volume you want to shrink:
 
 
 [centos@ip-172-31-21-241 ~]$ df -h
+
     Filesystem      Size  Used Avail Use% Mounted on
     /dev/xvda1      8.0G  1.6G  6.5G  20% /
     devtmpfs        480M     0  480M   0% /dev
