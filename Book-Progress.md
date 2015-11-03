@@ -13,7 +13,7 @@ http://atodorov.org/blog/2014/02/07/aws-tip-shrinking-ebs-root-volume-size/
 
 Write down details of volume you want to shrink:
 
-    Name: AWS-Linux
+    Name: Zabbix CentOS7
     Instance ID: i-4d93c888
     Root device /dev/sda1
     Block devices /dev/sda1
@@ -45,22 +45,16 @@ Write down details of volume you want to shrink:
     tmpfs           497M   13M  484M   3% /run
     tmpfs           497M     0  497M   0% /sys/fs/cgroup
 
-[ec2-user@ip-172-31-23-121 ~]$ cat /etc/fstab
+[centos@ip-172-31-21-241 ~]$ cat /etc/fstab
 
-    LABEL=/     /           ext4    defaults,noatime  1   1
-    tmpfs       /dev/shm    tmpfs   defaults        0   0
-    devpts      /dev/pts    devpts  gid=5,mode=620  0   0
-    sysfs       /sys        sysfs   defaults        0   0
-    proc        /proc       proc    defaults        0   0
+    #
+    # /etc/fstab
+    # Created by anaconda on Mon Sep 29 21:48:54 2014
+    #
+    # Accessible filesystems, by reference, are maintained under '/dev/disk'
+    # See man pages fstab(5), findfs(8), mount(8) and/or blkid(8) for more info
+    #
+    UUID=0f790447-ebef-4ca0-b229-d0aa1985d57f /                       xfs     defaults        1 1
 
-[ec2-user@ip-172-31-23-121 ~]$ cat /etc/mtab
 
-    rootfs / rootfs rw 0 0
-    proc /proc proc rw,relatime 0 0
-    sysfs /sys sysfs rw,relatime 0 0
-    devtmpfs /dev devtmpfs rw,relatime,size=500892k,nr_inodes=125223,mode=755 0 0
-    devpts /dev/pts devpts rw,relatime,gid=5,mode=620,ptmxmode=000 0 0
-    tmpfs /dev/shm tmpfs rw,relatime 0 0
-    /dev/xvda1 / ext4 rw,noatime,data=ordered 0 0
-    none /proc/sys/fs/binfmt_misc binfmt_misc rw,relatime 0 0
 
