@@ -22,7 +22,7 @@ Write down details of volume you want to shrink:
 
 /etc/grub file:
 
-cat /etc/grub.conf
+    cat /etc/grub.conf
     default=0
     timeout=0
 
