@@ -22,14 +22,18 @@ Write down details of volume you want to shrink:
 
 /etc/grub file:
 
+cat /etc/grub.conf
     default=0
-    fallback=1
-    timeout=1
-    hiddenmenu
-    title Amazon Linux 2015.03 (3.14.48-33.39.amzn1.x86_64)
-    root (hd0,0)
-    kernel /boot/vmlinuz-3.14.48-33.39.amzn1.x86_64 root=LABEL=/ console=ttyS0
-    initrd /boot/initramfs-3.14.48-33.39.amzn1.x86_64.img
+    timeout=0
+
+
+title CentOS Linux (3.10.0-229.11.1.el7.x86_64) 7 (Core)
+	root (hd0)
+	kernel /boot/vmlinuz-3.10.0-229.11.1.el7.x86_64 ro root=UUID=0f790447-ebef-4ca0-b229-d0aa1985d57f console=hvc0 LANG=en_US.UTF-8
+title CentOS Linux 7 (3.10.0-123.8.1.el7.x86_64)
+	root (hd0)
+	kernel /boot/vmlinuz-3.10.0-123.8.1.el7.x86_64 ro root=UUID=0f790447-ebef-4ca0-b229-d0aa1985d57f console=hvc0 LANG=en_US.UTF-8
+	initrd /boot/initramfs-3.10.0-123.8.1.el7.x86_64.img
 
 
 [centos@ip-172-31-21-241 ~]$ df -h
