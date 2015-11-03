@@ -32,12 +32,13 @@ Write down details of volume you want to shrink:
     initrd /boot/initramfs-3.14.48-33.39.amzn1.x86_64.img
 
 
-[ec2-user@ip-172-31-23-121 ~]$ df -h
-
+[centos@ip-172-31-21-241 ~]$ df -h
     Filesystem      Size  Used Avail Use% Mounted on
-    /dev/xvda1      7.8G  1.2G  6.6G  15% /
-    devtmpfs        490M   56K  490M   1% /dev
-    tmpfs           499M     0  499M   0% /dev/shm
+    /dev/xvda1      8.0G  1.6G  6.5G  20% /
+    devtmpfs        480M     0  480M   0% /dev
+    tmpfs           497M     0  497M   0% /dev/shm
+    tmpfs           497M   13M  484M   3% /run
+    tmpfs           497M     0  497M   0% /sys/fs/cgroup
 
 [ec2-user@ip-172-31-23-121 ~]$ cat /etc/fstab
 
