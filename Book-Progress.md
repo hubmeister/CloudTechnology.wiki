@@ -14,9 +14,9 @@ http://atodorov.org/blog/2014/02/07/aws-tip-shrinking-ebs-root-volume-size/
 Write down details of volume you want to shrink:
 
     Name: AWS-Linux
-    Instance ID: i-6cba8ba9
-    Root device /dev/xvda
-    Block devices /dev/xvda
+    Instance ID: i-4d93c888
+    Root device /dev/sda1
+    Block devices /dev/sda1
     AZ: us-west-2a
 
 
