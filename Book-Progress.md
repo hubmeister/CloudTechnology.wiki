@@ -87,6 +87,7 @@ Make the directories and and mount the file systems:
     mkdir /source
     mkdir /target
     [root@ip-172-31-21-241 centos]# mount /dev/xvdg1 /source
+    [root@ip-172-31-21-241 centos]# mount /dev/xvdf /target
 
 /etc/grub file:
 
