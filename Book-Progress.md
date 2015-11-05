@@ -83,6 +83,7 @@ Now the mkfs.ext4 command:
     Writing superblocks and filesystem accounting information: done 
 
 Here you need to sort out the UUID conflicts
+https://liquidat.wordpress.com/2007/10/15/short-tip-get-uuid-of-hard-disks/
 
     There are several ways to get the UUID. The first one uses the /dev/ directory. While you are on is you might want to check other by-* directories, I never knew of them.
 
