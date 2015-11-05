@@ -59,6 +59,7 @@ fdisk -l after attaching the volumes
     I/O size (minimum/optimal): 512 bytes / 512 bytes
 
 Now the mkfs.ext4 command:
+
     [root@ip-172-31-21-241 centos]# mkfs.ext4 /dev/xvdf
     mke2fs 1.42.9 (28-Dec-2013)
     Filesystem label=
