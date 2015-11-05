@@ -58,6 +58,29 @@ fdisk -l after attaching the volumes
     Sector size (logical/physical): 512 bytes / 512 bytes
     I/O size (minimum/optimal): 512 bytes / 512 bytes
 
+Now the mkfs.ext4 command:
+    [root@ip-172-31-21-241 centos]# mkfs.ext4 /dev/xvdf
+    mke2fs 1.42.9 (28-Dec-2013)
+    Filesystem label=
+    OS type: Linux
+    Block size=4096 (log=2)
+    Fragment size=4096 (log=2)
+    Stride=0 blocks, Stripe width=0 blocks
+    196608 inodes, 786432 blocks
+    39321 blocks (5.00%) reserved for the super user
+    First data block=0
+    Maximum filesystem blocks=805306368
+    24 block groups
+    32768 blocks per group, 32768 fragments per group
+    8192 inodes per group
+    Superblock backups stored on blocks: 
+	32768, 98304, 163840, 229376, 294912
+
+    Allocating group tables: done                            
+    Writing inode tables: done                            
+    Creating journal (16384 blocks): done
+    Writing superblocks and filesystem accounting information: done 
+
 /etc/grub file:
 
     cat /etc/grub.conf
