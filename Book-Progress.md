@@ -30,6 +30,34 @@ Write down details of volume you want to shrink:
     Block Device /dev/sdg
     EBS ID vol-571f2fa3
 
+fdisk -l after attaching the volumes
+    [root@ip-172-31-21-241 centos]# fdisk -l
+
+    Disk /dev/xvda: 8589 MB, 8589934592 bytes, 16777216 sectors
+    Units = sectors of 1 * 512 = 512 bytes
+    Sector size (logical/physical): 512 bytes / 512 bytes
+    I/O size (minimum/optimal): 512 bytes / 512 bytes
+    Disk label type: dos
+    Disk identifier: 0x000aec37
+
+    Device Boot      Start         End      Blocks   Id  System
+    /dev/xvda1   *        2048    16777215     8387584   83  Linux
+
+    Disk /dev/xvdg: 8589 MB, 8589934592 bytes, 16777216 sectors
+    Units = sectors of 1 * 512 = 512 bytes
+    Sector size (logical/physical): 512 bytes / 512 bytes
+    I/O size (minimum/optimal): 512 bytes / 512 bytes
+    Disk label type: dos
+    Disk identifier: 0x000aec37
+
+    Device Boot      Start         End      Blocks   Id  System
+    /dev/xvdg1   *        2048    16777215     8387584   83  Linux
+
+    Disk /dev/xvdf: 3221 MB, 3221225472 bytes, 6291456 sectors
+    Units = sectors of 1 * 512 = 512 bytes
+    Sector size (logical/physical): 512 bytes / 512 bytes
+    I/O size (minimum/optimal): 512 bytes / 512 bytes
+
 /etc/grub file:
 
     cat /etc/grub.conf
