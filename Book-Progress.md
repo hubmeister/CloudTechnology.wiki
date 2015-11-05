@@ -17,6 +17,7 @@ Write down details of volume you want to shrink:
     Instance ID: i-4d93c888
     Root device /dev/sda1
     Block devices /dev/sda1
+    EBS ID vol-16f253e2
     AZ: us-west-2a
 
 
