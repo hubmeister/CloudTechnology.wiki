@@ -82,6 +82,17 @@ Now the mkfs.ext4 command:
     Creating journal (16384 blocks): done
     Writing superblocks and filesystem accounting information: done 
 
+Here you need to sort out the UUID conflicts
+
+    There are several ways to get the UUID. The first one uses the /dev/ directory. While you are on is you might want to check other by-* directories, I never knew of them.
+
+    $ ls -l /dev/disk/by-uuid
+    lrwxrwxrwx 1 root root 10 11. Okt 18:02 53cdad3b-4b01-4a6c-a099-be1cdf1acf6d -> ../../sda2
+    Another way to get the uuid by usage of the tool blkid:
+
+    $ blkid /dev/sda1
+    /dev/sda1: LABEL="/" UUID="ee7cf0a0-1922-401b-a1ae-6ec9261
+    
 Make the directories and and mount the file systems:
 
     mkdir /source
