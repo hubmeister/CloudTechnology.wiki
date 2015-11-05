@@ -19,11 +19,16 @@ Write down details of volume you want to shrink:
     Block devices /dev/sda1
     EBS ID vol-16f253e2
     AZ: us-west-2a
+
     Snapshot Name: Zabbix-CentOS7-vol-snapshot
     View snapshot snap-3bc68a6b
+    Block Device /dev/sdf
+    EBS ID vol-ce01313a
+
     Volume Based on Snapshot: View snapshot snap-3bc68a6b
     Volume empty 3G: vol-ce01313a
-
+    Block Device /dev/sdg
+    EBS ID vol-571f2fa3
 
 /etc/grub file:
 
