@@ -82,6 +82,12 @@ Now the mkfs.ext4 command:
     Creating journal (16384 blocks): done
     Writing superblocks and filesystem accounting information: done 
 
+Make the directories and and mount the file systems:
+
+    mkdir /source
+    mkdir /target
+   [root@ip-172-31-21-241 centos]# mount /dev/xvdg1 /source
+
 /etc/grub file:
 
     cat /etc/grub.conf
