@@ -89,6 +89,13 @@ Make the directories and and mount the file systems:
     [root@ip-172-31-21-241 centos]# mount /dev/xvdg1 /source
     [root@ip-172-31-21-241 centos]# mount /dev/xvdf /target
 
+Now run rsync to sync up the file systems:
+
+    [root@ip-172-31-21-241 centos]# rsync -aHAXxSP /source/ /target
+    lots of output here and then finally:
+    sent 1513077677 bytes  received 1010776 bytes  17708636.88 bytes/sec
+    total size is 1538175084  speedup is 1.02
+
 /etc/grub file:
 
     cat /etc/grub.conf
