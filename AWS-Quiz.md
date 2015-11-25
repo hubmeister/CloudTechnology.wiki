@@ -45,4 +45,22 @@ In regard to AWS EC2, the data stored on a local instance store will persist ___
 
 The data stored on a local instance store will persist only as long as that instance is running. However, data that is stored on an Amazon EBS volume will persist independently of the life of the instance.
 
+On Amazon EC2, file encryption depends on the operating system. Amazon EC2 instances running Windows can use the built-in Encrypting File System (EFS) feature. This feature will handle the encryption and decryption of files and folders automatically and make the process transparent to the users. 
+What does EFS encryption encrypt?
 
+    Individual files +
+    The entire file system
+    Individual folders
+    Individual files and folders
+
+On Amazon EC2, file encryption depends on the operating system. Amazon EC2 instances running Windows can use the built-in Encrypting File System (EFS) feature. This feature will handle the encryption and decryption of files and folders automatically and make the process transparent to the users .
+However, despite its name, EFS doesn’t encrypt the entire file system; instead, it encrypts individual files.
+
+When it comes to accessing (retrieving and storing) data, the cloud is designed to handle massively parallel operations. In order to achieve maximum performance and throughput, you should leverage __________________.
+
+    multiple availability zones
+    multiple regions and multiple availability zones
+    multiple slave worker nodes
+    request parallelization +
+
+When it comes to accessing (retrieving and storing) data, the cloud is designed to handle massively parallel operations. In order to achieve maximum performance and throughput, you should leverage request parallelization. Multi-threading your requests by using multiple concurrent threads will store or fetch the data faster than requesting it sequentially. Hence, wherever possible, the processes of a cloud application should be made thread-safe through a share-nothing philosophy and leverage multi-threading.
