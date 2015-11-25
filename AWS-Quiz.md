@@ -5,7 +5,7 @@ Which one of the following AWS services has more than a single End-point?
     AWS Elastic Beanstalk +
     Amazon CloudFront
 
-Supports 8 regions and 8 end-points - the others have one each
+Beanstalk supports 8 regions and 8 end-points - the others have one each
 
 In Amazon AWS, which one of the following statements about Key Pairs is correct?
 
