@@ -35,3 +35,14 @@ A user is planning to launch a scalable web application. Which of the below ment
     Region.
 
 In AWS, the instance size decides the I/O characteristics. The provisioned IOPS ensures higher throughput, and lower latency. The region does affect the latency; latency will always be less when the instance is near to the end user. Within a region the user uses any AZ and this does not affect the latency. The AZ is mainly for fault toleration or HA.
+
+In regard to AWS EC2, the data stored on a local instance store will persist _______.
+
+    only as long as that instance is not stopped
+    only as long as that instance is not terminated.
+    independently of the life of the instance.
+    only as long as that instance is running +
+
+The data stored on a local instance store will persist only as long as that instance is running. However, data that is stored on an Amazon EBS volume will persist independently of the life of the instance.
+
+
